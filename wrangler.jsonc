@@ -1,0 +1,26 @@
+{
+  "name": "roku-radar-server",
+  "main": "src/index.js",
+  "compatibility_date": "2024-11-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "roku-radar-db",
+      "database_id": "AQUI_VA_UN_ID"
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "USER_ROOMS",
+        "class_name": "UserRoom"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["UserRoom"]
+    }
+  ]
+}

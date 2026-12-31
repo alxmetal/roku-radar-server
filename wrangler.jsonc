@@ -6,7 +6,7 @@
     {
       "binding": "DB",
       "database_name": "roku-radar-db",
-      "database_id": "AQUI_VA_UN_ID"
+      "database_id": "4a14ba08-927a-46b0-b6cc-0812938772c4"
     }
   ],
   "durable_objects": {
